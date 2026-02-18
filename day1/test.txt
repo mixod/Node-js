@@ -1,0 +1,19 @@
+I am learning Backend
+
+
+//refrence
+Concepts Learned
+
+Node runtime
+
+CommonJS modules
+
+module.exports and require
+
+Built-in modules
+
+HTTP server
+
+req and res
+
+Basic routing

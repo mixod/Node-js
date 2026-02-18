@@ -1,0 +1,13 @@
+Express.js setup
+
+JSON parsing with express.json()
+
+Middleware (app.use())
+
+Route parameters (req.params)
+
+GET, POST, PUT, DELETE methods
+
+Array-based CRUD (users/products)
+
+Status codes: 200, 201, 404, 400
